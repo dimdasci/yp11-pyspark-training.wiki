@@ -4,7 +4,7 @@ Welcome to the yp11-pyspark-training wiki!
 
 ### PySpark
 
-#### How to find and count empty records
+#### How to find and count empty records ([Source](https://sparkbyexamples.com/pyspark/pyspark-find-count-of-null-none-nan-values/))
 
 In case if a dataframe has no string columns we can do this way
 

@@ -6,4 +6,4 @@ Welcome to the yp11-pyspark-training wiki!
 
 To checkout remote branch locally:
 
-`git checkout --track origin/_<branch-name>_`
+`git checkout --track origin/<branch-name>`

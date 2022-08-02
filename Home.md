@@ -33,3 +33,7 @@ The idea was explained at StackOverlow post [PySpark: Fill NAs with mode of colu
 To checkout remote branch locally:
 
 `git checkout --track origin/<branch-name>`
+
+## References
+
+- [Learning Apache Spark with Python](https://runawayhorse001.github.io/LearningApacheSpark/index.html)

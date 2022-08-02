@@ -22,6 +22,12 @@ Having a string columns requires a check for empty strings, literal "None" or "N
                                )).alias(c)
                         for c in df.columns])
 
+### How to fill na with aggregates from another column
+
+The idea is to get a temporary dataframe grouped by target column with an aggregate value. Then we can left join the grouped dataframe with the original one. And finally we can apply coalesce transformer to fill empty value with aggregates. 
+
+The idea was explained at StackOverlow post [PySpark: Fill NAs with mode of column based on aggregation of other columns](https://stackoverflow.com/questions/65928710/pyspark-fill-nas-with-mode-of-column-based-on-aggregation-of-other-columns)
+
 ### Git 
 
 To checkout remote branch locally:

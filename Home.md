@@ -22,7 +22,7 @@ Having a string columns requires a check for empty strings, literal "None" or "N
                                )).alias(c)
                         for c in df.columns])
 
-### How to fill na with aggregates from another column
+#### How to fill na with aggregates from another column
 
 The idea is to get a temporary dataframe grouped by target column with an aggregate value. Then we can left join the grouped dataframe with the original one. And finally we can apply coalesce transformer to fill empty value with aggregates. 
 

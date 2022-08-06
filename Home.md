@@ -1,6 +1,6 @@
-Welcome to the yp11-pyspark-training wiki!
 
-## Lessons learned
+
+## Recipes and tips 
 
 ### PySpark
 
@@ -28,6 +28,17 @@ The idea is to get a temporary dataframe grouped by target column with an aggreg
 
 The idea was explained at StackOverlow post [PySpark: Fill NAs with mode of column based on aggregation of other columns](https://stackoverflow.com/questions/65928710/pyspark-fill-nas-with-mode-of-column-based-on-aggregation-of-other-columns)
 
+#### Another way of filling na with mean
+
+    from pyspark.ml.feature import Imputer
+
+    imputer = Imputer(
+         inputCols= ["total_bedrooms"],
+       outputCols = ["{}_imputed".format(c) for c in ["total_bedrooms"]]
+    ).setStrategy("mean")
+    df = imputer.fit(df).transform(df) 
+
+
 ### Git 
 
 To checkout remote branch locally:
@@ -37,3 +48,6 @@ To checkout remote branch locally:
 ## References
 
 - [Learning Apache Spark with Python](https://runawayhorse001.github.io/LearningApacheSpark/index.html)
+- [PySpark Tutorial](https://www.tutorialspoint.com/pyspark/index.htm)
+- [PySpark Tutorial for Beginners: Learn with EXAMPLES](https://www.guru99.com/pyspark-tutorial.html)
+- [Apache Spark™ Tutorial: Getting Started with Apache Spark on Databricks](https://databricks.com/spark/getting-started-with-apache-spark/machine-learning#load-sample-data)

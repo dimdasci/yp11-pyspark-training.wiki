@@ -39,6 +39,8 @@ The idea was explained at StackOverlow post [PySpark: Fill NAs with mode of colu
     df = imputer.fit(df).transform(df) 
 
 
+The way to group by another column is here https://stackoverflow.com/questions/67515224/simpleimputer-with-groupby
+
 ### Git 
 
 To checkout remote branch locally:
